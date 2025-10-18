@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>instal androd 16</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+      background-color: #f7f9fa;
+    }
+
+    img {
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #222;
+    }
+
+    button {
+      padding: 12px 24px;
+      background-color: #3ddc84;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background-color: #2fb96d;
+    }
+
+    /* Zone de chargement cachée au départ */
+    #chargement {
+      display: none;
+      margin-top: 30px;
+      font-size: 20px;
+      color: #444;
+    }
+
+    /* Barre de progression */
+    .barre {
+      width: 0;
+      height: 10px;
+      background-color: #3ddc84;
+      border-radius: 5px;
+      margin: 10px auto;
+      transition: width 2s ease;
+    }
+
+    .conteneur-barre {
+      width: 200px;
+      height: 10px;
+      background-color: #ddd;
+      border-radius: 5px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+  </style>
+
+  <script>
+    function installer() {
+      // Cache le bouton
+      const bouton = document.getElementById("bouton-install");
+      bouton.style.display = "none";
+
+      // Montre le texte de chargement
+      const chargement = document.getElementById("chargement");
+      chargement.style.display = "block";
+
+      // Lance l’animation de la barre
+      const barre = document.querySelector(".barre");
+      setTimeout(() => {
+        barre.style.width = "100%";
+      }, 100);
+
+      // Après 3 secondes → redirection
+      setTimeout(() => {
+        window.location.href = "index2.html";
+      }, 3000);
+    }
+  </script>
+</head>
+
+<body>
+  <img src="assets/android.png" width="200" height="200" alt="Android">
+  <h1>instal androd 16</h1>
+
+  <button id="bouton-install" onclick="installer()">instal androd 16</button>
+
+  <div id="chargement">
+    <p>instaling androd 16...</p>
+    <div class="conteneur-barre">
+      <div class="barre"></div>
+    </div>
+  </div>
+</body>
+</html>
